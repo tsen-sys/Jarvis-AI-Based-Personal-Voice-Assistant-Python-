@@ -1,0 +1,24 @@
+[
+  {
+    "task": "Create a FastAPI app",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code_snippet\": {\n    \"python\": \"\"\"\nfrom fastapi import FastAPI\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    return {\"message\": \"Hello, World!\"}\n\"\"\"\n  }\n}\n```",
+    "status": "started"
+  },
+  {
+    "task": "Create a FastAPI app",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code_snippet\": {\n    \"python\": \"\"\"\nfrom fastapi import FastAPI\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    return {\"message\": \"Hello, World!\"}\n\"\"\"\n  }\n}\n```",
+    "status": "success",
+    "confidence": 0.95
+  },
+  {
+    "task": "Create a FastAPI app",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code_snippet\": {\n    \"python\": \"\"\"\nfrom fastapi import FastAPI\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    return {\"message\": \"Hello, World!\"}\n\"\"\"\n  }\n}\n```",
+    "status": "started"
+  },
+  {
+    "task": "Create a FastAPI app",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code_snippet\": {\n    \"python\": \"\"\"\nfrom fastapi import FastAPI\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    return {\"message\": \"Hello, World!\"}\n\"\"\"\n  }\n}\n```",
+    "status": "success",
+    "confidence": 0.95
+  }
+]

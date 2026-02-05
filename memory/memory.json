@@ -1,0 +1,182 @@
+[
+  {
+    "id": "18ecca8e-b41e-47be-802f-349438c1dbba",
+    "task": "Create a FastAPI app that intentionally fails once and then succeeds.",
+    "intent": "A challenge!\n\n**Intent:** `code`\n\nHere's the FastAPI app that intentionally fails once and then succeeds:\n\n```python\nfrom fastapi import FastAPI, HTTPException\n\napp = FastAPI()\n\n@app.get(\"/fail\")\nasync def fail():\n    raise HTTPException(status_code=500, detail=\"Intentional failure\")\n\n@app.get(\"/success\")\nasync def success():\n    return {\"message\": \"Success!\"}\n```\n\n**JSON Response:**\n\n```json\n{\n  \"message\": \"Success!\"\n}\n```\n\nRun the app with `uvicorn main:app --host 0.0.0.0 --port 8000`, and you'll see that the first request to `/fail` will fail with a 500 error, while subsequent requests to `/success` will succeed.\n\n**Note:** This example is intentionally simple to illustrate the concept. In a real-world scenario, you'd want to handle errors more robustly and provide meaningful error messages.",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T12:55:19.109167"
+  },
+  {
+    "id": "d7caa897-f652-4ed2-ab91-29688e97cd2a",
+    "task": "system",
+    "intent": "system",
+    "status": "failed",
+    "error": "Invalid token found in code: {",
+    "fix": null,
+    "confidence": 0.1,
+    "timestamp": "2026-01-08T12:59:29.070671"
+  },
+  {
+    "id": "467a9c1e-b3b8-42ff-ba89-e9593d9f2134",
+    "task": "Create a FastAPI app that intentionally fails once and then succeeds.",
+    "intent": "A challenge!\n\n**Intent:** `code`\n\nHere's the FastAPI app that intentionally fails once and then succeeds:\n\n```python\nfrom fastapi import FastAPI, HTTPException\n\napp = FastAPI()\n\n@app.get(\"/fail\")\nasync def fail():\n    raise HTTPException(status_code=500, detail=\"Intentional failure\")\n\n@app.get(\"/success\")\nasync def success():\n    return {\"message\": \"Success!\"}\n```\n\n**JSON Response:**\n\n```json\n{\n  \"message\": \"Success!\"\n}\n```\n\nRun the app with `uvicorn main:app --host 0.0.0.0 --port 8000`, and you'll see that the first request to `/fail` will fail with a 500 error, while subsequent requests to `/success` will succeed.\n\n**Note:** This example is intentionally simple to illustrate the concept. In a real-world scenario, you'd want to handle errors more robustly and provide meaningful error messages.",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T13:04:36.321439"
+  },
+  {
+    "id": "f40ccef3-1068-419e-b7b1-a7ffbee7cbd5",
+    "task": "system",
+    "intent": "system",
+    "status": "failed",
+    "error": "Invalid token found in code: {",
+    "fix": null,
+    "confidence": 0.1,
+    "timestamp": "2026-01-08T13:09:02.781587"
+  },
+  {
+    "id": "5c059afd-99fa-435b-b9bc-0422a21bda29",
+    "task": "Create a FastAPI app that intentionally fails once and then succeeds.",
+    "intent": "A challenge!\n\n**Intent:** `code`\n\nHere's the FastAPI app that intentionally fails once and then succeeds:\n\n```python\nfrom fastapi import FastAPI, HTTPException\n\napp = FastAPI()\n\n@app.get(\"/fail\")\nasync def fail():\n    raise HTTPException(status_code=500, detail=\"Intentional failure\")\n\n@app.get(\"/success\")\nasync def success():\n    return {\"message\": \"Success!\"}\n```\n\n**JSON Response:**\n\n```json\n{\n  \"message\": \"Success!\"\n}\n```\n\nRun the app with `uvicorn main:app --host 0.0.0.0 --port 8000`, and you'll see that the first request to `/fail` will fail with a 500 error, while subsequent requests to `/success` will succeed.\n\n**Note:** This example is intentionally simple to illustrate the concept. In a real-world scenario, you'd want to handle errors more robustly and provide meaningful error messages.",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T13:43:13.900404"
+  },
+  {
+    "id": "9d0db656-4a3a-407c-b539-962ea92da1b8",
+    "task": "Create a FastAPI app that intentionally fails once and then succeeds.",
+    "intent": "A challenge!\n\n**Intent:** `code`\n\nHere's the FastAPI app that intentionally fails once and then succeeds:\n\n```python\nfrom fastapi import FastAPI, HTTPException\n\napp = FastAPI()\n\n@app.get(\"/fail\")\nasync def fail():\n    raise HTTPException(status_code=500, detail=\"Intentional failure\")\n\n@app.get(\"/success\")\nasync def success():\n    return {\"message\": \"Success!\"}\n```\n\n**JSON Response:**\n\n```json\n{\n  \"message\": \"Success!\"\n}\n```\n\nRun the app with `uvicorn main:app --host 0.0.0.0 --port 8000`, and you'll see that the first request to `/fail` will fail with a 500 error, while subsequent requests to `/success` will succeed.\n\n**Note:** This example is intentionally simple to illustrate the concept. In a real-world scenario, you'd want to handle errors more robustly and provide meaningful error messages.",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T13:46:10.090670"
+  },
+  {
+    "id": "f33a457b-3869-4b1a-9e19-8dae42d75e7b",
+    "task": "Create a FastAPI app that crashes on first run using ZeroDivisionError,",
+    "intent": "A clever request!\n\nHere's the code for a FastAPI app that crashes on first run due to a ZeroDivisionError:\n\n**app.py**\n```python\nfrom fastapi import FastAPI\n\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    try:\n        1 / 0  # Boom!\n    except ZeroDivisionError as e:\n        raise e\n\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)\n```\nNow, let's classify the intent:\n\n**Intent:** code\n\n**Brief explanation:** The intent is to create a FastAPI app that crashes on first run due to a ZeroDivisionError, which is a programming error.\n\nHere's the JSON response:\n```json\n{}\n```\nNote: Since the app crashes immediately, there won't be any actual JSON response.",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T13:50:06.857902"
+  },
+  {
+    "id": "b08162f2-b7df-4d27-9266-6f53e7b16afd",
+    "task": "Create a FastAPI app that crashes on first run using ZeroDivisionError,",
+    "intent": "A clever request!\n\nHere's the code for a FastAPI app that crashes on first run due to a ZeroDivisionError:\n\n**app.py**\n```python\nfrom fastapi import FastAPI\n\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    try:\n        1 / 0  # Boom!\n    except ZeroDivisionError as e:\n        raise e\n\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)\n```\nNow, let's classify the intent:\n\n**Intent:** code\n\n**Brief explanation:** The intent is to create a FastAPI app that crashes on first run due to a ZeroDivisionError, which is a programming error.\n\nHere's the JSON response:\n```json\n{}\n```\nNote: Since the app crashes immediately, there won't be any actual JSON response.",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T13:52:19.849039"
+  },
+  {
+    "id": "b8c75ac1-d0d1-48c9-9917-159b8845c192",
+    "task": "then fix itself and succeed.",
+    "intent": "{\n\"intent\": \"system\",\n\"description\": \"The user wants JARVIS to repair or recover from an issue, implying a problem with its own functionality.\"\n}",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T13:52:28.256267"
+  },
+  {
+    "id": "0e8ec7fa-fda8-48dc-ac2f-a36c3de9959f",
+    "task": "then fix itself and succeed.",
+    "intent": "{\n\"intent\": \"system\",\n\"description\": \"The user wants JARVIS to repair or recover from an issue, implying a problem with its own functionality.\"\n}",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T13:55:25.026750"
+  },
+  {
+    "id": "94f9e360-0311-47c8-9324-994d35dfb34b",
+    "task": "Create a FastAPI app.",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code\": {\n    \"python\": [\n      \"from fastapi import FastAPI\\n\",\n      \"app = FastAPI()\\n\",\n      \"@app.get('/hello')\\n\",\n      \"def hello_world():\\n\",\n      \"    return {'message': 'Hello, World!'}\"\n    ]\n  }\n}\n```",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T14:02:58.629037"
+  },
+  {
+    "id": "6f286154-eae4-496f-bab7-3a6b6612ff5c",
+    "task": "Create a FastAPI app.",
+    "intent": "**Intent:** code\n\n**JSON Response:**\n```\n{\n  \"app_name\": \"FastAPI App\",\n  \"description\": \"A Python-based web framework for building APIs\",\n  \"code\": {\n    \"python\": [\n      \"from fastapi import FastAPI\\n\",\n      \"app = FastAPI()\\n\",\n      \"@app.get('/hello')\\n\",\n      \"def hello_world():\\n\",\n      \"    return {'message': 'Hello, World!'}\"\n    ]\n  }\n}\n```",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T14:05:45.796714"
+  },
+  {
+    "id": "bf0f3bee-c122-4655-9878-89b13d06b35f",
+    "task": "At the top level of the file (not inside a function),",
+    "intent": "A new interaction!\n\n**Intent Classification:**\n\"code\"\n\n**Explanation:** The input appears to be related to programming or coding, likely a request for assistance with writing or understanding code.\n\n**JSON Response:**\n{\n\"intent\": \"code\"\n}",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T14:05:57.640029"
+  },
+  {
+    "id": "8ce372b9-2a04-4e11-8968-aec52ea40a7d",
+    "task": "At the top level of the file (not inside a function),",
+    "intent": "A new interaction!\n\n**Intent Classification:**\n\"code\"\n\n**Explanation:** The input appears to be related to programming or coding, likely a request for assistance with writing or understanding code.\n\n**JSON Response:**\n{\n\"intent\": \"code\"\n}",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T14:07:26.506464"
+  },
+  {
+    "id": "bc40c77c-fb7b-4f64-ba93-c7453da4a240",
+    "task": "add the line: 1 / 0",
+    "intent": "{\n\"intent\": \"code\",\n\"data\": {\n\"line\": \"1 / 0\"\n}\n}",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T14:07:32.859299"
+  },
+  {
+    "id": "09609428-dc9c-4e0b-a403-f197ecc9abb4",
+    "task": "add the line: 1 / 0",
+    "intent": "{\n\"intent\": \"code\",\n\"data\": {\n\"line\": \"1 / 0\"\n}\n}",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T14:09:11.155440"
+  },
+  {
+    "id": "44a00cf8-6673-4ff8-a8eb-f126b7782a6e",
+    "task": "Do not guard it. Do not explain it.",
+    "intent": "{\n\"intent\": \"system\"\n}",
+    "status": "started",
+    "error": null,
+    "fix": null,
+    "confidence": null,
+    "timestamp": "2026-01-08T14:09:13.800452"
+  },
+  {
+    "id": "8c33459e-946a-4e58-a0d9-42593da581b5",
+    "task": "Do not guard it. Do not explain it.",
+    "intent": "{\n\"intent\": \"system\"\n}",
+    "status": "success",
+    "error": null,
+    "fix": null,
+    "confidence": 0.95,
+    "timestamp": "2026-01-08T14:11:36.123862"
+  }
+]
